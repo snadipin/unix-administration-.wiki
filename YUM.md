@@ -52,4 +52,9 @@ YUM:
 *      yum repolist # it will lsit all th erepositries that system have 
 
 *        - yum repolist
+*   In redhat and centOS systems , the repositary infotrmation is present in cd /etc/yum.repos.d directory
+* to clean the local yum database to see the new updates use 
+* yum clean all
+* yum update - it will check locally installed packages with available online packages.
+
 
