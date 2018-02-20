@@ -1,0 +1,1 @@
+The /etc/fstab File. fstab is a system configuration file on Linux and other Unix-like operating systems that contains information about major filesystems on the system. ... The term filesystem can refer to a hierarchy of directories (also called a directory tree) that is used to organize files on a computer system.
